@@ -16,8 +16,9 @@
     backdrop-filter: blur(8px) ;
 }
 
-.active{
-    color: #67d9fb;
-    
+.active {
+    color: #fff;
+    background: #679;
+    border-radius: 50px;
 
 }
