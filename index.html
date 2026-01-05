@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+     <link rel="stylesheet" href="style.css">
+</head> 
+<body class="bg-light">
+  
+    <!-- NAVBAR -->
+     <nav class="navbar navbar-expand-lg bg-white border-bottom shadow small custom-nav fixed-top" style="--bs-bg-opacity: .9;" >
+     <div class="container">
+        <a href="index.html" class="navbar-brand" >
+            <span class="brand-gradient"> <i class="bi bi-stars"></i> THE EVERYTHING BLOG</span>
+        </a>   
+
+        <button type="button" data-bs-toggle="collapse" data-bs-target="#blog-navbar" aria-expanded="false" aria-controls="#blog-navbar" aria-label="Toggle Navigation" class="navbar-toggler"> <span class="navbar-toggler-icon"></span></button>
+
+        <div class="collapse navbar-collapse" id="blog-navbar">
+            <ul class="navbar-nav mb-2 mb-lg-0 ms-auto">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link text-dark active">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a href="categories.html" class="nav-link text-dark">CATEGORIES</a>
+            </li>
+                <li class="nav-item">
+                    <a href="posts.html" class="nav-link text-dark">POSTS</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages.html" class="nav-link text-dark">PAGES</a>
+                </li>
+                <li class="nav-item">
+                    <a href="search.html" class="nav-link text-dark">SEARCH</a>
+                </li>
+                <li class="nav-item">
+                    <a href="default.html" class="nav-link text-dark">DEFAULT</a>
+                </li>
+            </ul>
+
+            <form class="d-flex" role="search">
+                <div class="input-group">
+                    <input type="search" class="form-control form-control-sm" placeholder="Search for.." >
+                    <button type="submit" class="btn btn-sm btn-info"> 
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+     </div>
+    </nav>
+<!-- NAVBAR -->
+  
+<!-- BANNER -->
+ <section class="banner-holder pt-5">
+    <div class="container">
+     <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="banner-content text-white text-center py-5 my-5">
+                <h1>Welcome to <span class="brand-gradient"> <br> The Everything Blog </span> </h1>
+                <p>Here, we make posts about anything that has been,is being and maybe even will be talked later...</p>
+                <a href="#" class="btn btn-info text-white opacity-75" data-bs-target="#subscribe-modal" data-bs-toggle="modal"  ><i class="bi bi-newspaper"></i> Subscribe to our newsletters</a>
+            </div>
+        </div>
+     </div>
+    </div>
+</section>
+<!-- BANNER -->
+
+<!-- FOOTER -->
+ <!-- <footer class="main-footer fixed-bottom text-bg-dark p-4 text-center">
+    <p class="m-0"><small>Everything Blog &copy;</small>2025,All Rights Reserved </p>
+ </footer> -->
+<!-- FOOTER -->
+
+<!-- SUBSCRIBE MODAL -->
+
+<div class="modal fade" id="subscribe-modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header text-bg-info">
+               
+                <h5 class="modal-title text-white">  Want to get our hourly updates?</h5>
+                <button type="button" class="btn-close btn-close-white" aria-label="close" data-bs-dismiss="modal" ></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-2">
+                                <input type="text" class="form-control form-control-sm " required placeholder="First Name">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-2">
+                                <input type="text" class="form-control form-control-sm " required placeholder="Last Name">
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="mb-2">
+                                <input type="email" class="form-control form-control-sm " required placeholder="Email">
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="d-grid">
+                              <button type="submit" class="btn btn-sm btn-info text-white"> <i class="bi bi-newspaper"></i> Subscribe</button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- SUBSCRIBE MODAL -->
+
+
+<!--HOME POSTS  -->
+<div class="section home-posts">
+    <div class="container">
+        <div class="row g-4 py-4">
+            <div class="col-md-3 mt-3">
+                <div class="card shadow-sm mb-3 ">
+                    <img src="https://images.unsplash.com/photo-1750993736951-c60a6f7c0846?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDB8fHdoaXRlJTIwZmxvd2VycyUyMGFuZCUyMHZhc2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500" alt="a colorful image">
+                    <div class="card-body">
+                        <h3 class="fs-5 text-center"> Eco-friendly Plants.</h3>
+                        <p class="small fw-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis accusamus doloremque vel?</p>
+                        <a href="#" class="btn btn-sm btn-info opacity-75 rounded-pill text-white mx-auto d-block">Read More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mt-3">
+                <div class="card shadow-sm mb-3 ">
+                    <img src="https://images.unsplash.com/photo-1608099269227-82de5da1e4a8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzB8fGJvb2tzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="book image">
+                    <div class="card-body">
+                        <h3 class="fs-5 text-center">Our Favorite Reads.</h3>
+                        <p class="small fw-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis accusamus doloremque vel?</p>
+                        <a href="#" class="btn btn-sm btn-info opacity-75 rounded-pill text-white mx-auto d-block">Read More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mt-3">
+                <div class="card shadow-sm mb-3">
+                    <img src="https://images.unsplash.com/photo-1624715080044-8d9e1e5aa3b2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHJlY2lwZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500" alt="a recipe image">
+                    <div class="card-body">
+                        <h3 class="fs-5 text-center">Trying Vegan Recipes.</h3>
+                        <p class="small fw-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis accusamus doloremque vel?</p>
+                        <a href="#" class="btn btn-sm btn-info opacity-75 rounded-pill text-white mx-auto d-block">Read More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mt-3">
+                <div class="card shadow-sm mb-3 ">
+                    <img src="https://images.unsplash.com/photo-1528728935509-22fb14722a30?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHNvbmd8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500" alt="a colorful image">
+                    <div class="card-body">
+                        <h3 class="fs-5 text-center">Top 100 Songs</h3>
+                        <p class="small fw-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis accusamus doloremque vel?</p>
+                        <a href="#" class="btn btn-sm btn-info opacity-75 rounded-pill text-white mx-auto d-block">Read More...</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--HOME POSTS  -->
+
+ <footer class="main-footer  text-bg-dark p-4 text-center">
+    <p class="m-0"><small>Everything Blog &copy;</small>2025,All Rights Reserved </p>
+ </footer>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>  
+</body>
+</html>
+
+
+

@@ -1,0 +1,23 @@
+.brand-gradient {
+    background: #71CFC9;
+    background: repeating-radial-gradient(circle farthest-corner at center center, #71CFC9 0%, #CF81BD 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+.banner-holder, .main-page-header {
+    background-image: url(img/andrew-ridley-jR4Zf-riEjI-unsplash.jpg);
+    background-size: cover;
+    background-position: bottom;
+}
+
+.custom-nav {
+    backdrop-filter: blur(8px) ;
+}
+
+.active{
+    color: #67d9fb;
+    
+
+}
